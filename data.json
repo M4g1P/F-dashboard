@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-03T19:49:27.005315+00:00",
+  "updated_at": "2026-12-03T20:31:50.550078+00:00",
   "indicators": [
     {
       "symbol": "SPY",
       "label": "S&P 500 (SPY)",
-      "price": 737.2,
-      "change_pct": -0.2246704382426939,
+      "price": 738.71,
+      "change_pct": -0.020301545624337124,
       "ok": true
     },
     {
       "symbol": "QQQ",
       "label": "Nasdaq 100 (QQQ)",
-      "price": 669.62,
-      "change_pct": 0.5043076276528703,
+      "price": 672.08,
+      "change_pct": 0.8735328550415828,
       "ok": true
     },
     {
       "symbol": "DIA",
       "label": "Dow Jones (DIA)",
-      "price": 510.97,
-      "change_pct": -0.3199313318117061,
+      "price": 511.29,
+      "change_pct": -0.2575057060923496,
       "ok": true
     },
     {
       "symbol": "AAPL",
       "label": "Apple",
-      "price": 345.88,
-      "change_pct": -1.4446502350762196,
+      "price": 346.12,
+      "change_pct": -1.3762644251317806,
       "ok": true
     },
     {
       "symbol": "MSFT",
       "label": "Microsoft",
-      "price": 467.34,
-      "change_pct": -1.9305829521131583,
+      "price": 467.57,
+      "change_pct": -1.882318378310326,
       "ok": true
     }
   ]
