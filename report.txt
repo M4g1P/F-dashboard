@@ -1,8 +1,8 @@
 Market Update
-S&P 500 (SPY)           705.29    +0.25%
-Nasdaq 100 (QQQ)        640.57    +1.26%
-Dow Jones (DIA)         490.21    -0.28%
-Apple                   338.65    -0.81%
-Microsoft               439.91    -0.38%
+S&P 500 (SPY)           697.43    -1.11%
+Nasdaq 100 (QQQ)        631.80    -1.37%
+Dow Jones (DIA)         485.31    -1.00%
+Apple                   332.67    -1.77%
+Microsoft               428.19    -2.66%
 
-Updated: 2026-12-12 10:30 UTC
+Updated: 2026-12-15 10:59 UTC
